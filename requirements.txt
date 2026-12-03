@@ -1,0 +1,13 @@
+# Wearable heart-rate error propagation simulation (wearable_hr_sim.py v2.1)
+# Python >= 3.10. Tested with Python 3.10 (numpy 2.2, pandas 2.3, scipy 1.15,
+# matplotlib 3.10) and Python 3.14.
+
+# Simulation module
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+
+# Notebook (figures and execution)
+matplotlib>=3.7
+jupyterlab>=4.0
+ipykernel>=6.0
